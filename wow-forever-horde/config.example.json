@@ -1,0 +1,42 @@
+{
+  "_comment": "Template. Claude copies it to config.json and fills it in during setup. Empty or null values are required: the listener refuses to start until they are filled. Coordinates are measured on the user's own screen; see references/calibration.md.",
+  "ruleset": "",
+  "character": {
+    "race": "",
+    "class": "",
+    "sex": "",
+    "first_name": "",
+    "second_name": ""
+  },
+  "calibrated_at": "",
+  "screen_frame": null,
+  "coords": {
+    "bnet_play": null,
+    "ruleset_pvp": null,
+    "ruleset_select": null,
+    "race": null,
+    "class": null,
+    "sex": null,
+    "customize": null,
+    "name_first": null,
+    "name_second": null,
+    "finish": null,
+    "dialog_okay": null
+  },
+  "timings_s": {
+    "play_to_ruleset": 10.3,
+    "select_to_creator": 4.5,
+    "between_picks": 0.6,
+    "customize_to_names": 1.0,
+    "after_finish": 1.0
+  },
+  "poll_interval_s": 5,
+  "retry": {
+    "burst_size": 3,
+    "burst_gap_s": 1.5,
+    "throttled_backoff_s": 40,
+    "after_locked_extra_min": 5,
+    "tail_min": 10,
+    "tail_gap_s": 45
+  }
+}
