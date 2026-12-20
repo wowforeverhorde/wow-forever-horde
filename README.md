@@ -2,13 +2,15 @@
   <a href="https://wowforeverhorde.com"><img src="assets/logo-horizontal.png" alt="WoW Forever Horde" width="520"></a>
 </p>
 
+<h1 align="center">WoW Forever population imbalance error: Horde fix</h1>
+
 <p align="center">
   <b>Is Horde locked on WoW: Forever? Live status, alerts and a free Claude skill that creates your Horde character the moment the lock opens.</b>
 </p>
 
 <p align="center">
   <a href="https://wowforeverhorde.com"><img src="https://img.shields.io/badge/Live_status-wowforeverhorde.com-e14b32?style=for-the-badge" alt="Live status on wowforeverhorde.com"></a>
-  <a href="https://github.com/wowforeverhorde/wow-forever-horde/releases/latest/download/wow-forever-horde.zip"><img src="https://img.shields.io/badge/Download-Claude_skill_(free)-f2e3cb?style=for-the-badge" alt="Download the Claude skill"></a>
+  <a href="https://github.com/wowforeverhorde/wow-forever-horde-population-imbalance-fix/releases/latest/download/wow-forever-horde.zip"><img src="https://img.shields.io/badge/Download-Claude_skill_(free)-f2e3cb?style=for-the-badge" alt="Download the Claude skill"></a>
 </p>
 
 <p align="center">
@@ -20,7 +22,7 @@
 
 <a href="https://wowforeverhorde.com"><img src="assets/hero-locked.webp" alt="The Horde gate, chained shut"></a>
 
-## The lock
+## The population imbalance error
 
 On WoW: Forever, the **PvP** and **RP-PvP** rulesets stop new characters of the faction with more players. When Horde is blocked, character creation ends with:
 
@@ -54,7 +56,7 @@ More on the site: **[Claude skill for the population imbalance](https://wowforev
 
 ### Install
 
-1. **[Download `wow-forever-horde.zip`](https://github.com/wowforeverhorde/wow-forever-horde/releases/latest/download/wow-forever-horde.zip)** (also on [wowforeverhorde.com](https://wowforeverhorde.com/wow-forever-claude-skill-fix-population-imbalance)). Don't unpack it.
+1. **[Download `wow-forever-horde.zip`](https://github.com/wowforeverhorde/wow-forever-horde-population-imbalance-fix/releases/latest/download/wow-forever-horde.zip)** (also on [wowforeverhorde.com](https://wowforeverhorde.com/wow-forever-claude-skill-fix-population-imbalance)). Don't unpack it.
 2. Claude app: **Plugins → Add → Upload plugin**. Claude Code: copy the folder to `~/.claude/skills/wow-forever-horde/`.
 3. Allow the domain **wowforeverhorde.com** in Claude's settings, and turn on **Computer use** in the Claude desktop app.
 4. Say: **"Use wow-forever-horde to get me a Horde character."**
@@ -71,7 +73,7 @@ The site and the skill are free and stay free. If they got you in, a donation ke
 
 **[Donate on wowforeverhorde.com](https://wowforeverhorde.com/donate)** · [Ko-fi](https://ko-fi.com/wowforeverhorde) · [Buy Me a Coffee](https://buymeacoffee.com/wowforeverhorde) · [PayPal](https://www.paypal.com/paypalme/flowwerpowwer) · [Revolut](https://revolut.me/razvancsst)
 
-Found a bug in the skill? [Open an issue](https://github.com/wowforeverhorde/wow-forever-horde/issues).
+Found a bug in the skill? [Open an issue](https://github.com/wowforeverhorde/wow-forever-horde-population-imbalance-fix/issues).
 
 ---
 
